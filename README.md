@@ -63,7 +63,11 @@ including all the complex bus voltages and all the bus angles.
 ```
 
 # CIRCUIT DIAGRAM:
-<img width="975" height="578" alt="image" src="https://github.com/user-attachments/assets/5cef0960-0f22-42ee-bc2a-738160808357" />
+<img width="917" height="762" alt="image" src="https://github.com/user-attachments/assets/26925afd-cab9-4fe3-b830-1bf7cc06e7ba" />
+
+# Results:
+<img width="1032" height="745" alt="image" src="https://github.com/user-attachments/assets/8a6d0883-f9e1-4c5a-8008-60c6b31bc7fc" />
+
 
 # OUTPUT: 
 S.No.	Observation	Voltage (kV) / Current (A)
