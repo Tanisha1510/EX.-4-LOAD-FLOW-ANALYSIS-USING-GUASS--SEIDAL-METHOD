@@ -1,4 +1,4 @@
-**LOAD-FLOW-ANALYSIS-USING-GAUSS--SEIDAL-METHOD**
+# LOAD-FLOW-ANALYSIS-USING-GAUSS--SEIDAL-METHOD
 # INTRODUCTION
 The Gauss–Seidel method is an iterative numerical technique used to solve the nonlinear load-flow equations. Starting from an initial voltage estimate, the bus voltages are updated successively using the latest available values until the change between iterations satisfies a specified convergence tolerance. In this teaching activity, students explore the method conceptually and use ETAP to construct a network model and perform load-flow studies.
 The activity connects the mathematical procedure—bus classification, specified power, voltage updates, and convergence—with the practical interpretation of ETAP results. The software is used as a simulation and visualization environment; the underlying numerical method is discussed separately so that students understand what the solver is calculating.
@@ -70,17 +70,8 @@ including all the complex bus voltages and all the bus angles.
 
 
 # OUTPUT: 
-S.No.	Observation	Voltage (kV) / Current (A)
-1	Bus 1 Voltage	14.03 kV
-2	Bus 2 Voltage	4.16 kV
-3	Bus 3 Voltage	4.16 kV
-4	Bus 4 Voltage	4.16 kV
-5	Bus 5 Voltage	4.16 kV
-6	Source feeder current	137.6 A
-7	Transformer T1 feeder current	760.9 A
-8	Bus 3 feeder current	744.8 A
-9	Bus 5 feeder current	744.8 A
-10	Bus 4 feeder current	473.1 A
+<img width="376" height="202" alt="image" src="https://github.com/user-attachments/assets/b4803e24-dfaf-46cd-96b7-a4012b89a89d" />
+
 
 # CONCLUSION:
 The load flow analysis of the three-bus power system was successfully performed using the Gauss-Seidel method and verified using ETAP. The voltage magnitudes obtained at Bus 1, Bus 2 and Bus 3 are 100%, 95.95% and 93.46%, respectively. Bus 1 maintains the reference voltage, while Bus 2 and Bus 3 experience voltage drops due to the connected loads and line impedances. The slack bus power and line flows were obtained, confirming the power flow distribution in the system.
