@@ -83,5 +83,5 @@ S.No.	Observation	Voltage (kV) / Current (A)
 10	Bus 4 feeder current	473.1 A
 
 # CONCLUSION:
-The ETAP-supported learning activity provides students with an applied understanding of load-flow analysis and the Gauss–Seidel iterative concept. By connecting bus classification and voltage-update theory with a practical single-line network model, students can observe how system data influence bus voltages and power flows. The activity encourages analytical thinking, software familiarity, and interpretation of power-system operating conditions
+The load flow analysis of the three-bus power system was successfully performed using the Gauss-Seidel method and verified using ETAP. The voltage magnitudes obtained at Bus 1, Bus 2 and Bus 3 are 100%, 95.95% and 93.46%, respectively. Bus 1 maintains the reference voltage, while Bus 2 and Bus 3 experience voltage drops due to the connected loads and line impedances. The slack bus power and line flows were obtained, confirming the power flow distribution in the system.
 
